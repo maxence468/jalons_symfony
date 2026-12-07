@@ -3,6 +3,8 @@
 /.env.local
 /.env.local.php
 /.env.*.local
+.env/
+/.env.*
 /config/secrets/prod/prod.decrypt.private.php
 /public/bundles/
 /var/
@@ -18,3 +20,4 @@
 /public/assets/
 /assets/vendor/
 ###< symfony/asset-mapper ###
+.env

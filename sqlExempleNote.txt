@@ -1,0 +1,35 @@
+Table jalon {
+	id_jalon int [primary key, increment
+	id_type_jalon int not null
+	nom varchar not null
+	date date not null
+	date_fin date null default: "NULL"
+	heure_debut time not null
+	heure_fin time not null
+	description text not null
+	statut jalon statut default: "A faire"
+]  finir de faire les classes de ça jsp ou j'en suis
+
+Enum jalon_statut{
+	"A faire"
+	"En cours"
+	"Terminé"
+}
+
+Table type_jalon{
+	id_type_jalon int primary key increment
+	code varchar not null unique
+	nom varchar not null
+]
+
+ref: jalon.id_type_jalon > type_jalon.id_type_jalon
+
+Table jalon_etape{
+	id_jalon_etape int primary key, increment
+	id_jalon int not null
+	nom varchar not null
+	ordre int not null
+	valide bool default False
+]
+
+ref: jalon_etape.id_jalon > jalon.id_jalon 
